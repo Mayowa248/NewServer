@@ -1,0 +1,181 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="firstproject.css" type="text/css" >
+        <meta name="viewport" content="width=device-width, intial-scale=2.0">
+    </head>
+    <body>
+        <nav>
+            <div class="innernav">
+                <div class="logo"><img src="logo.svg" width="120px"></div>
+                <div class="links">
+                    <a href="">About us</a>
+                    <a href="">Services</a>
+                    <a href="">Use cases</a>
+                    <a href="">Pricing</a>
+                    <a href="">Blog</a>
+                    <a href="" class="button">Request a quote</a>
+                </div>
+            </div>
+        </nav>
+        <div class="start">
+            <div class="innerstart">
+                <div class="intro">
+                    <h1>Navigating the digital landscape for success</h1>
+                    <p>Our digital marketing agency helps businesses grow and succeed onlne through a range of services including SEO, PPC, social media marketing, and content creation.</p>
+                    <button>Book a consultation</button>
+                </div>
+                <img src="illustration.svg" width="48%">
+            </div>
+        </div>
+        <div class="complogos">
+            <div class="complogosinner">
+                <img src="amazon.svg">
+                <img src="dribble.svg">
+                <img src="hubspot.svg">
+                <img src="notion.svg">
+                <img src="netflix.svg">
+                <img src="zoom.svg">
+            </div>
+        </div>
+        <div class="services">
+            <div class="servicesinner">
+                <h2>Services</h2>
+                <p>At our digital maketing, we offer a range of services to help businesses grow and succeed online. These services include:</p>
+            </div>
+        </div>
+        <div class="section">
+            <div class="innersection">
+                <div class="section1">
+                    <div class="servicebox whiteback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service1.svg" width="100%">
+                        </div>
+                    </div>
+                    <div class="servicebox greenback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service2.svg" width="100%">
+                        </div>
+                    </div>
+                </div>
+                <div class="section1">
+                    <div class="servicebox blackback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service3.svg" width="100%">
+                        </div>
+                    </div>
+                    <div class="servicebox whiteback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service4.svg" width="100%">
+                        </div>
+                    </div>
+                </div>
+                <div class="section1">
+                    <div class="servicebox greenback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service5.svg" width="100%">
+                        </div>
+                    </div>
+                    <div class="servicebox blackback">
+                        <div class="left-service sideservice">
+
+                        </div>
+                        <div class="right-service sideservice">
+                            <img src="service6.svg" width="100%">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="details">
+            <div class="innerdetails">
+                <div class="detail1">
+
+                </div>
+                <div class="detail2">
+                    <img src="toobig.png" width="100%">
+                </div>
+            </div>
+        </div>
+        <div class="case">
+            <div class="innercase">
+                <h2>Case Studies</h2>
+                <p>Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+            </div>
+        </div>
+        <div class="caser">
+            <div class="innercaser">
+                <div class="caser1 caserd">
+                    <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales</p>
+                </div>
+                <div class="caser2 caserd">
+                    <p>For a B2B software company we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic</p>
+                </div>
+                <div class="caser3 caserd">
+                    <p>For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales</p>
+                </div>
+            </div>
+        </div>
+        <div class="working">
+            <div class="innerworking">
+                <h2>Our Working Progress</h2>
+                <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <div id="smooth">
+                    <div  class="innersmooth">
+                        <div class="line">
+                            <div class="line1">01</div>
+                            <div class="line2">Consultation</div>
+                            <div class="line3">
+                                <img id="image1" onclick="show()" src="Plus.png">
+                                <img id="image2" onclick="hide()" src="Minus.png">
+                            </div>
+                        </div>
+                        <p id="para">During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will help us understand your needs and tailor our services to best fit your requirments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            function show(){
+                let smooth = document.getElementById("smooth");
+                let lemon = "#B9FF66";
+                smooth.style.backgroundColor = lemon;
+                let para = document.getElementById("para");
+                para.style.display = "block";
+                let plus = document.getElementById("image1");
+                plus.style.display = "none";
+                let minus = document.getElementById("image2");
+                minus.style.display = "block";
+            };
+            function hide(){
+                let smooth = document.getElementById("smooth");
+                let lemon = "#F3F3F3";
+                smooth.style.backgroundColor = lemon;
+                let para = document.getElementById("para");
+                para.style.display = "none";
+                let plus = document.getElementById("image1");
+                plus.style.display = "block";
+                let minus = document.getElementById("image2");
+                minus.style.display = "none";
+            }
+        </script>
+    </body>
+</html>

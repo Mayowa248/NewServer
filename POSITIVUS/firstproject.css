@@ -1,0 +1,254 @@
+ @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+ * {
+     font-family: "Space Grotesk", sans-serif;
+ }
+ nav{
+    padding-top:30px;
+    padding-bottom:10px;
+ }
+ .innernav {
+     display: flex;
+     align-items: center; 
+
+     max-width: 900px;
+     margin: auto;
+ }
+
+ .links {
+     margin-left: auto;
+     display: flex;
+     align-items: center;
+ }
+
+ .links a {
+     text-decoration: none;
+     color: black;
+     padding: 0px 20px;
+     font-size: 14px;
+ }
+
+ .links .button {
+     border: 1px solid #191A23;
+     border-radius: 5px;
+     line-height: 37px;
+ }
+
+ .innerstart {
+     max-width: 900px;
+     margin: auto;
+     display: flex;
+     justify-content: space-between;
+     padding-bottom:30px;
+     padding-top:10px;
+ }
+.innerstart img{
+    width:48%;
+    position:relative;
+    top:30px;
+}
+
+ .intro {
+     max-width: 48%;
+     padding-top:0px;
+
+ }
+
+ .intro h1 {
+     font-size: 50px;
+ }
+ .intro p{
+    font-size:15px;
+ }
+ .intro button{
+    height:40px;
+    width:180px;
+    background-color:#191A23;
+    border-radius:10px;
+    color:white;
+    margin-top:10px;
+ }
+ .complogos{
+    padding:30px 0px;
+ }
+ .complogosinner{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+ }
+  .complogosinner img{
+    width:80px; 
+    filter:grayscale(30);
+  }
+  .servicesinner{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    padding-top:30px;
+  }
+  .servicesinner h2{
+    background-color:#B9FF66;
+    border-radius: 5px;
+    margin-right:30px;
+    padding:2.5px 5px;
+  }
+  .servicesinner p{
+    width:420px;
+    font-size:14px
+  }
+  .innersection{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+  }
+  .section1{
+    display:flex;
+    justify-content:space-between;
+  }
+  .servicebox{
+    width:48.4%;
+    height:220px;
+    border:1px solid #191A23;
+    border-radius:20px;
+    margin:20px 0px;
+    display:flex;
+    align-items:center;
+    justify-content: space-around;
+    box-shadow:0px 3px 0px 0px #191A23;
+  }
+  .sideservice{
+    width:40%;
+    height:75%;
+    display:flex;
+    align-items: center;
+  }
+  .whiteback{
+    background-color:#F3F3F3;
+  }
+  .greenback{
+    background-color:#B9FF66;
+  }
+  .blackback{
+    background-color:#191A23;
+  }
+  .details{
+    margin:60px 0px;
+  }
+  .innerdetails{
+    max-width:900px;
+    margin:auto;
+    height:200px;
+    background-color:#F3F3F3;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .detail1{
+    width:50%;
+  }
+  .detail2{
+    width:23%;
+  }
+  .innercase{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    align-items: center;
+  }
+.innercase h2{
+  background-color:#B9FF66;
+  border-radius: 5px;
+  margin-right:30px;
+  padding:2.5px 5px;
+}
+.innercase p{
+  width:500px;
+}
+.innercaser{
+  max-width:900px;
+  display:flex;
+  align-items: center;
+  justify-content:center;
+  background-color: #191A23;
+  color:#ffffff;
+  border-radius:20px;
+  margin: 40px auto;
+}
+.caser1{
+  border-right: 2px solid white;
+  padding-right:30px;
+  padding-left:30px;
+  margin:30px 0px;
+}
+.caser2{
+  border-right: 2px solid white;
+  padding-right:30px;
+  padding-left:30px;
+  margin:30px 0px;
+}
+.caser3{
+  padding-left:30px;
+  padding-right:30px;
+  margin:30px 0px;
+}
+.caser p{
+  margin:0px;
+}
+.innerworking{
+  max-width:900px;
+  margin: 30px auto;
+  display:flex;
+  align-items: center;
+}
+.innerworking h2{
+  background-color:#B9FF66;
+  border-radius: 5px;
+  margin-right:30px;
+  padding:2.5px 5px;
+}
+.innerworking p{
+  width:250px;
+}
+#smooth{
+  max-width:900px;
+  display:flex;
+  align-items: center;
+  background-color:#F3F3F3;
+  margin:  auto;
+  border:1px solid black;
+  border-radius:20px;
+  box-shadow:0px 2px 0px #191A23;
+}
+.innersmooth{
+  margin:35px;
+  display:flex;
+  flex-direction:column;
+  width:100%;
+}
+.innersmooth p{
+  border-top:2px solid black;
+  padding-top:20px;
+  display:none;
+}
+.line{
+  display:flex;
+  align-items:center;
+}
+.line1{
+  font-size:60px;
+    margin-right:20px;
+}
+.line2{
+  font-size:30px
+}
+.line3{
+  margin-left:auto;
+}
+#image2{
+  display:none;
+}
